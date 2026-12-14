@@ -19,6 +19,10 @@ class WorkerRepository {
         const updatedWorker = await WorkerModel.findOneAndUpdate({ userId }, updateData, { new: true });
         return updatedWorker ? updatedWorker.toObject() : null;
     }
+    async getWorkerById(workerId: Types.ObjectId): Promise<IWorker | null> {
+        const worker = await WorkerModel.findById(workerId);
+        return worker ? worker.toObject() : null;
+    }
 }
 
 export default WorkerRepository;
