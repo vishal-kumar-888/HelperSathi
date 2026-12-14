@@ -1,0 +1,74 @@
+ VISHAL KUMAR
+**Backend Developer | Entry-Level / Fresher**
+
+Bengaluru, Karnataka, India  
+Email: vishalarya22445@gmail.com | Phone: +91 9696956845  
+LinkedIn: https://linkedin.com/in/vishal-kumar-089865384  
+GitHub: https://github.com/vishal-kumar-888  
+LeetCode: https://leetcode.com/u/vishal_kumar_888/
+
+---
+
+## PROFESSIONAL SUMMARY
+
+Aspiring Backend Developer with hands-on experience building backend applications using Node.js, TypeScript, Express.js, MongoDB, and Redis. Strong foundation in Data Structures and Algorithms, Object-Oriented Programming, and backend architecture, with 170+ LeetCode problems solved using C++. Experienced in developing REST APIs, authentication systems, and real-time applications through personal projects. Seeking an entry-level Backend Developer or Software Engineer opportunity.
+
+## TECHNICAL SKILLS
+
+- **Programming Languages:** C++, TypeScript, JavaScript, SQL
+- **Backend Technologies:** Node.js, Express.js, REST APIs, Socket.IO
+- **Databases:** MongoDB, PostgreSQL, Redis
+- **Tools & Platforms:** Git, GitHub, Docker, Docker Compose
+- **Core Concepts:** Data Structures & Algorithms, OOP, Authentication, Authorization, Backend Architecture
+
+## PROJECTS
+
+### 1. Chat Application Backend
+**Tech Stack:** Node.js, Express.js, Socket.IO
+
+- Developed a real-time messaging backend supporting room-based communication.
+- Implemented WebSocket connection handling and session lifecycle management.
+- Added typing indicators, read receipts, and user presence tracking.
+- Worked on reducing message latency and improving real-time communication.
+
+**GitHub:** https://github.com/vishal-kumar-888/Chat_APP
+
+### 2. E-Commerce Backend API
+**Tech Stack:** Node.js, Express.js, MongoDB
+
+- Developed REST APIs for product, cart, checkout, and user management.
+- Implemented JWT-based authentication and role-based authorization.
+- Used middleware to protect authenticated routes.
+- Implemented MongoDB indexing and query optimization.
+- Deployed the backend application using Render.
+
+**GitHub:** https://github.com/vishal-kumar-888/Ecommerce  
+**Live Demo:** https://ecommerce-l7lf.onrender.com
+
+### 3. Nginx Load Balancer with Multiple Node.js Servers
+**Tech Stack:** Node.js, Nginx, Linux, Autocannon
+
+- Configured Nginx as a reverse proxy for multiple Node.js servers.
+- Practiced distributing incoming requests across backend servers.
+- Implemented round-robin load balancing.
+- Used Autocannon for load testing and server response analysis.
+- Practiced server configuration and troubleshooting in Linux.
+
+## EDUCATION
+
+**J.S. University**  
+Bachelor of Computer Applications (BCA), 2025
+
+Relevant Coursework: Data Structures and Algorithms, Database Management Systems, Object-Oriented Programming, Web Technologies, Operating Systems.
+
+## ACHIEVEMENTS
+
+- Solved 170+ problems on LeetCode using C++.
+- Earned the LeetCode 100 Days Badge.
+- Maintained 100+ active days on LeetCode.
+
+## ADDITIONAL INFORMATION
+
+- **Languages:** English, Hindi
+- **Technical Interests:** Backend Architecture, System Design, Distributed Systems, Open Source
+- **Availability:** Immediate / 15 days (confirm before applying)
