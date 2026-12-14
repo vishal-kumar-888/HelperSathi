@@ -49,4 +49,6 @@ const jobSchema = new Schema<IJob>(
   }
 );
 
+jobSchema.index({location:1});
+
 export const JobModel = model<IJob>("Job", jobSchema);
